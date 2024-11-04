@@ -1,6 +1,6 @@
 ### Nile is not installed
 
-If you see that message, then you need to check if Nile binary is in right place. 
+If you see that message, then you need to check if [Nile binary](https://github.com/imLinguin/nile/releases/latest) is in right place. 
 It needs to be:
  * at `C:\Program Files\Nile` or
  * at `{PlayniteDir}\Nile` if it's portable Playnite or
